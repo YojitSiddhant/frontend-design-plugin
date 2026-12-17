@@ -1,0 +1,12 @@
+# Operating-system files
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Dependency and build output
+node_modules/
+dist/
+build/
+.next/
