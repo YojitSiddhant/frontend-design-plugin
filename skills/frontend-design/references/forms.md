@@ -9,6 +9,8 @@
 - Design loading, success, failure, disabled, permission, and duplicate-submit states.
 - Use progressive disclosure for advanced settings and keep related choices together.
 - Put a task-first form where the user expects it when the product is a service or transaction. Preserve sequence, context, and actionable feedback rather than treating the form as decorative hero content.
+- Use persistent understandable labels, useful help, recovery instructions, and preservation of entered values after failure. Distinguish required, optional, read-only, disabled, and unavailable states.
+- Choose controls by selection model: one or many, searchable or bounded, temporary or committed, comparable or direct, frequent or occasional. Verify the choice with larger text, longer labels, keyboard, touch, and mobile layouts.
 
 ## Context
 

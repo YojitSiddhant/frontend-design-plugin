@@ -18,3 +18,5 @@ Workspaces and CRMs may need persistent side navigation and command menus. Comme
 ## Search and discovery
 
 Search-heavy products need clear query entry, relevant location or scope, categories, nearby filters, result count or scope, meaningful metadata, sorting where useful, progressive disclosure, no-result states, and mobile prioritization. Do not design a discovery interface like a marketing landing page.
+
+Select navigation components by hierarchy and context: use tabs for related views, breadcrumbs for hierarchical location, menus for choices/actions, and drawers or side navigation for larger structures. Preserve equivalent behavior across features without forcing identical layouts.

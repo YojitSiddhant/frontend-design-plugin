@@ -31,3 +31,14 @@ These sources provide observed production-design evidence, not templates or bran
 - [GitHub](https://github.com/) — dense ecosystem navigation, developer-oriented taxonomy, capability grouping, and functional credibility.
 
 Brand-specific pacing, colors, gradients, card treatments, navigation taxonomies, and visual identities are evidence for reasoning—not universal rules to reproduce.
+
+## Phase 1C — Professional Design System References
+
+These official sources provide formal guidance and reasoning, not visual templates or brand targets.
+
+- [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) — clarity, simplicity without indiscriminate minimalism, platform adaptation, typography legibility, accessibility, alignment, progressive disclosure, and content hierarchy.
+- [Google Material Design 3](https://m3.material.io/) — semantic foundations, design tokens, adaptive components, interaction states, theming, overlays, and contextual motion. Exact Material aesthetics are not universal defaults.
+- [IBM Carbon Design System](https://carbondesignsystem.com/) — enterprise foundations, semantic color and layered surfaces, productive versus expressive typography, spacing systems, action hierarchy, component states, and accessibility.
+- [Atlassian Design System](https://atlassian.design/) — decision tokens, spacing and optical adjustment, grids, content quality, inclusive language, accessibility, reusable components, and consistency across complex teamwork products.
+
+The generalizable contribution is the reasoning behind semantic roles, predictable behavior, states, accessibility, and controlled extension. Exact palettes, scales, dimensions, breakpoints, component implementations, and brand conventions remain system-specific.

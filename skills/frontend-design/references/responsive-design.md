@@ -15,5 +15,7 @@ Responsive design is content prioritization and structural transformation, not s
 - Hide, move, or progressively disclose secondary information only after identifying its role.
 - Test long labels, overflow, loading, empty, error, and keyboard states at narrow widths.
 - Decide explicitly what remains primary, what navigation transforms, what moves or disappears, what stacks, how grids and tables change, how imagery crops, and how typography, spacing, and touch targets adjust.
+- Test more than viewport widths: larger text, longer labels, localization, multiline content, orientation, safe areas where relevant, touch, pointer, and keyboard input.
+- Use expanded desktop space for useful parallel work or denser information when the task benefits from it; do not stretch mobile controls to fill a desktop pane.
 
 Responsive choices belong to the product context: storefront browsing, dense CRM work, booking, and document workflows have different priorities.

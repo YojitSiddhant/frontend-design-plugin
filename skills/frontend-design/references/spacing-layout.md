@@ -9,6 +9,7 @@
 - Prefer rows, dividers, and surface changes over wrapping every group in a card.
 - Keep primary content and actions visible; move secondary work into contextual panels or progressive disclosure.
 - Treat density as task-driven: open layouts can support focus, luxury, and storytelling; compact layouts can support comparison, discovery, and operations. Neither sparse nor dense is inherently more professional.
+- Use a structured spacing scale to reduce arbitrary decisions, with smaller values for related internals and larger values for groups and page composition. Allow small, deliberate optical corrections when mechanically applying a token creates visible imbalance; do not use this as permission for arbitrary spacing.
 
 ## Context
 

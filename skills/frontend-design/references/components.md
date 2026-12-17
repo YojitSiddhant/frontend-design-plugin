@@ -10,6 +10,44 @@
 
 Use meaningful variants for real states or contexts, not arbitrary visual combinations. Reuse the closest existing sibling pattern before creating a new component, and verify it in its real parent and all important states.
 
+## Semantic token reasoning
+
+Use the conceptual order:
+
+```text
+raw values → primitives → semantic tokens → component roles → product composition
+```
+
+Choose tokens by meaning, not because a raw value happens to look similar. Preserve and understand an existing project's token system before proposing changes; do not impose another system's names or values.
+
+## Reuse and extension order
+
+Prefer, in order:
+
+1. Existing component
+2. Existing variant
+3. Composition of existing primitives
+4. New domain-specific pattern or component
+5. New primitive only when the semantic need is genuinely missing
+
+A new component is justified when the required role is missing, the pattern recurs or has a clear domain boundary, accessibility and states can be defined, responsive behavior is understood, and it will not create a one-off visual fork.
+
+## Component-selection questions
+
+Before choosing a component, determine whether the user is reading, choosing, acting, editing, navigating, comparing, or monitoring; whether selection is single or multiple; whether comparison is needed; whether content is temporary; whether context must remain visible; how constrained the space is; which input methods and mobile states matter; and whether an existing semantic role already fits.
+
+## States and overlays
+
+For relevant components, account for default, hover, focus, active, pressed, selected, checked, disabled, loading, read-only, invalid, success, expanded, and collapsed states. Not every component needs every state, but required states must be explicit and must not rely on color alone.
+
+Choose overlays by interruption and context: dialogs pause a focused or consequential task; drawers and side panels preserve parent context for substantial secondary work; popovers and menus support brief local interactions; tooltips provide supplementary, non-actionable explanation. Avoid unnecessary nested overlays.
+
+Choose feedback by severity: inline validation for local field problems, inline or section messages for local information, banners for broader conditions, toasts for transient confirmation, dialogs for important interruptions, progress for meaningful duration, and empty/error states for missing content or recovery.
+
+## Action hierarchy
+
+Use one primary action per relevant decision context—not necessarily one primary button for an entire complex page. A page, dialog, drawer, side panel, or workflow section may each have a distinct primary action. Keep secondary actions lower-emphasis, style only destructive intent as destructive, use links for navigation and buttons for actions, and label actions by the result they produce. Icon-only actions need recognizable symbols and accessible names.
+
 ## Boundaries and shape
 
 Before creating a card or container, ask whether the content is an independent object, needs its own interaction boundary, is browsed or compared independently, or represents a real elevated layer. If not, prefer hierarchy, spacing, rows, sections, or dividers.

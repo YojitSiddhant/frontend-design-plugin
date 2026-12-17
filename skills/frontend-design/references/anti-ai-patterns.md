@@ -21,6 +21,10 @@ For each smell, first check product context and content purpose:
 
 These are review prompts, not rigid prohibitions. See `design-principles.md`, `dashboards.md`, and `websites.md` for context-specific exceptions.
 
+## Design-system discipline
+
+AI-looking interfaces often result from independent local decisions: arbitrary radius, spacing, colors, action emphasis, icons, gradients, states, dialogs, and one-off components. Use semantic roles, tokens, component purpose, explicit states, reusable behavior, accessibility, content standards, responsive rules, and controlled extension to remove arbitrary variation while preserving intentional variation from product context.
+
 ## Pre-approval review
 
 - What is the user's primary task, and what must be understood first?
