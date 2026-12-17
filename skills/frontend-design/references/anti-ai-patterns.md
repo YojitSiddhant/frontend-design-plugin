@@ -1,3 +1,22 @@
 # Anti-AI Patterns
 
-TODO: Document frontend patterns and decisions the plugin should actively avoid.
+## Decision rule
+
+Do not ban a visual treatment because it exists. Ask: does it improve hierarchy, comprehension, interaction, branding, or task completion? If not, remove it and prefer typography, spacing, alignment, rows, dividers, restrained surfaces, or semantic color.
+
+## Common smells
+
+For each smell, first check product context and content purpose:
+
+- **Card soup / excessive containers:** fragments relationships and makes every datum compete. Use sections, rows, spacing, or a selective surface; cards remain useful for bounded settings, summaries, or products.
+- **Excessive pills, badges, and rounded corners:** makes status and actions visually loud and interchangeable. Reserve them for compact status, category, count, or genuinely round controls.
+- **Arbitrary gradients, pastel overload, or gradient text:** adds decoration without hierarchy and weakens semantic color. Use brand color or a controlled focal treatment only when it communicates identity or emphasis.
+- **Meaningless oversized typography:** consumes space without improving understanding. Scale type to content importance, reading distance, and surface context.
+- **Excessive shadows, glows, or glassmorphism:** reduces clarity and implies elevation everywhere. Prefer borders and surface contrast; reserve elevation for floating layers.
+- **Icon spam or decorative badges:** increases scanning cost and ambiguity. Use icons for recognizable actions, objects, status, or navigation; label unfamiliar concepts.
+- **Centering everything:** weakens reading flow and action alignment. Align to the task, content edges, and surrounding landmarks.
+- **Excessive whitespace:** can hide relationships and reduce useful density. Use whitespace to group and prioritize, not to make every screen feel like a landing page.
+- **Generic SaaS dashboard composition:** imports a familiar shell without understanding the product. Derive landmarks, navigation, and content structures from the user's workflow.
+- **Decorative motion:** distracts when it does not explain a state change. Keep motion short, reversible, and respectful of reduced-motion preferences.
+
+These are review prompts, not rigid prohibitions. See `design-principles.md`, `dashboards.md`, and `websites.md` for context-specific exceptions.

@@ -1,3 +1,18 @@
 # Responsive Design
 
-TODO: Document responsive and adaptive design guidance.
+## Core principle
+
+Responsive design is content prioritization and structural transformation, not simply shrinking desktop UI.
+
+## P0
+
+- Identify the primary task and preserve it at every viewport.
+- Transform navigation into a drawer, menu, or compact control when persistent desktop navigation no longer fits.
+- Reprioritize table columns, rows, filters, and actions; use an alternate mobile composition when comparison cannot survive narrow width.
+- Stack and resize form controls while preserving labels, errors, action order, and touch targets.
+- Make dialogs and side panels viewport-aware, with usable scrolling and clear close/focus behavior.
+- Adjust typography and spacing selectively; do not uniformly compress everything.
+- Hide, move, or progressively disclose secondary information only after identifying its role.
+- Test long labels, overflow, loading, empty, error, and keyboard states at narrow widths.
+
+Responsive choices belong to the product context: storefront browsing, dense CRM work, booking, and document workflows have different priorities.
