@@ -13,3 +13,5 @@
 Operational interfaces may use compact type and several gray steps (Twenty documents a 13px-root, dense workspace system). Marketing and commerce can use larger type and more whitespace when it supports communication or product discovery. Neither scale is universal.
 
 Typography should carry hierarchy before color, cards, or decoration.
+
+Large type is justified when a focused proposition deserves attention; compact type is justified when users scan metadata, filters, listings, or technical detail. Do not use oversized headings to compensate for vague content.

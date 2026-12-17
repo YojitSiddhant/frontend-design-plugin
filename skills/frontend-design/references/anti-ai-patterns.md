@@ -20,3 +20,14 @@ For each smell, first check product context and content purpose:
 - **Decorative motion:** distracts when it does not explain a state change. Keep motion short, reversible, and respectful of reduced-motion preferences.
 
 These are review prompts, not rigid prohibitions. See `design-principles.md`, `dashboards.md`, and `websites.md` for context-specific exceptions.
+
+## Pre-approval review
+
+- What is the user's primary task, and what must be understood first?
+- Why is this content inside a card? Would spacing, alignment, typography, a row, section, or divider work better?
+- Why is this color, radius, icon, heading size, whitespace, or animation present?
+- Does the statistic or promotional element communicate something real?
+- Does this section exist because the product needs it, or because generic AI templates commonly generate it?
+- Does the mobile layout structurally adapt?
+- Does the result feel specific to this product without imitating another brand?
+- Could any decorative element be removed without losing meaning?

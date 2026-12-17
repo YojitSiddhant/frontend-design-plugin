@@ -8,6 +8,7 @@
 - Choose page width and density from reading mode: focused work, scanning, editing, browsing, or marketing communication.
 - Prefer rows, dividers, and surface changes over wrapping every group in a card.
 - Keep primary content and actions visible; move secondary work into contextual panels or progressive disclosure.
+- Treat density as task-driven: open layouts can support focus, luxury, and storytelling; compact layouts can support comparison, discovery, and operations. Neither sparse nor dense is inherently more professional.
 
 ## Context
 

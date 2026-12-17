@@ -10,3 +10,5 @@
 - On narrow screens, prioritize columns, transform to stacked records, or provide a deliberate horizontal strategy; do not let a table become accidental clipping.
 
 Dense tables are appropriate in CRM, analytics, and operational products, not automatically in marketing or simple consumer flows.
+
+Discovery products may need result grids or listing cards instead when users browse independent visual objects; choose the structure from the decision users must make.

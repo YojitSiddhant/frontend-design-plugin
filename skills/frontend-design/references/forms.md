@@ -8,6 +8,7 @@
 - Make the primary submit action clear and distinguish cancellation, reset, and destructive actions.
 - Design loading, success, failure, disabled, permission, and duplicate-submit states.
 - Use progressive disclosure for advanced settings and keep related choices together.
+- Put a task-first form where the user expects it when the product is a service or transaction. Preserve sequence, context, and actionable feedback rather than treating the form as decorative hero content.
 
 ## Context
 

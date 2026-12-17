@@ -14,3 +14,20 @@ Phase 1A research sources. These are provenance for extracted principles, not te
 ## Evidence standard
 
 Use repository paths as provenance for principles. Do not copy substantial source code, assets, branding, or complete layouts. Context-specific evidence must not become a universal rule without cross-repository support.
+
+## Phase 1B — Production Website References
+
+These sources provide observed production-design evidence, not templates or brand targets.
+
+- [Apple](https://www.apple.com/) — focused product storytelling, campaign pacing, product imagery, concise copy, and restrained hierarchy.
+- [Airbnb](https://www.airbnb.com/) — search-first marketplace composition, listing cards as independent objects, filters, metadata, and discovery footers.
+- [Uber](https://www.uber.com/) — task-first service forms, audience-specific paths, direct CTAs, and operational clarity.
+- [Vercel](https://vercel.com/) — technical platform taxonomy, product breadth, ecosystem navigation, and high-contrast infrastructure presentation.
+- [Stripe](https://stripe.com/) — long-form product education, technical evidence, pricing clarity, customer proof, and developer-oriented navigation.
+- [Linear](https://linear.app/) — product-led storytelling, interface previews, workflow vocabulary, compact navigation, and precise visual identity.
+- [Zomato](https://www.zomato.com/) — local food discovery, collections, filters, offers, scale evidence, and high-density result metadata.
+- [Swiggy](https://www.swiggy.com/) — location-first discovery, multi-service categories, search, grocery taxonomy, and transactional density.
+- [Notion](https://www.notion.com/) — contextual product examples, interface-led explanation, approachable collaboration storytelling, and flexible product positioning.
+- [GitHub](https://github.com/) — dense ecosystem navigation, developer-oriented taxonomy, capability grouping, and functional credibility.
+
+Brand-specific pacing, colors, gradients, card treatments, navigation taxonomies, and visual identities are evidence for reasoning—not universal rules to reproduce.

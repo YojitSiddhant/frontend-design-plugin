@@ -11,3 +11,5 @@
 - Keep contrast, text resizing, zoom, long labels, errors, and overflow in the design review.
 
 Accessibility belongs in primitives and component APIs, not as a final visual pass. Test real compositions, not only isolated stories.
+
+Search, filters, date pickers, menus, drawers, and responsive navigation need the same keyboard, focus, labeling, and state discipline as forms and dialogs.
