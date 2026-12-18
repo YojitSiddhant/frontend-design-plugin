@@ -176,6 +176,10 @@ The plugin received a targeted evidence-based hardening pass for semantic whites
 
 Research basis: current first-party guidance from GitHub Primer, Atlassian Design System, IBM Carbon, and Apple Human Interface Guidelines, plus the secondary Design System Skills reference. See `references/reference-sources.md`.
 
+## V1.1 implementation intelligence refinement (2026-12-18)
+
+Added compact, decision-oriented implementation matrices to the existing canonical references for responsive transformations, data-interface adaptation, interaction/state selection, and dashboard toolbar/filter adaptation. No new pattern layer or copied source code was introduced; the existing Audit → Design → Implementation → Verification architecture remains unchanged.
+
 ## Phase 2A–2B — Claude Plugin Packaging
 
 The v1 engine was audited against Anthropic's current Claude plugin and skill specifications, then given the minimum installable-plugin packaging. The existing references and workflows remain unchanged. The package now uses a Claude plugin manifest, `1.0.0` metadata, and explicit skill frontmatter for automatic discovery while preserving the lightweight router and automatic model invocation. The plugin remains knowledge/skill-only without commands, agents, hooks, MCP servers, connectors, scripts, credentials, or network capabilities.

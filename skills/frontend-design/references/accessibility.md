@@ -19,3 +19,9 @@ Search, filters, date pickers, menus, drawers, and responsive navigation need th
 - Support semantic structure, readable contrast, keyboard and multiple input methods, visible focus, accessible labels, text alternatives, non-color cues, text scaling, reflow, reduced motion, inclusive language, predictable navigation, and actionable errors/recovery.
 - Test content changes as well as viewport changes: larger text, longer labels, localization, multiline controls, and expanded content must not cause clipping or loss of meaning.
 - Keep platform-specific APIs contextual. Apply the underlying principle—adaptable text, safe content boundaries, and user control—without importing platform conventions into every web project.
+
+## Interaction implementation checks
+
+When using a dialog, drawer, sheet, menu, popover, or disclosure, specify intentional focus entry, logical reading order, an accessible name, keyboard containment where appropriate, Escape/close behavior, focus return, and background interaction control. Preserve these behaviors when the interaction transforms across widths; do not infer accessibility from the visual container alone.
+
+For loading, empty, no-results, permission, error, retry, success, and disabled states, communicate the actual condition semantically and provide the appropriate recovery or next action. Verify state announcements, focus placement after updates, keyboard and touch access, text expansion, and reflow in the real composition. Mark runtime or specialist checks as needing manual verification when source inspection cannot prove them.

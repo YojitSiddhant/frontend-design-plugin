@@ -57,3 +57,11 @@ Use a coherent product shape language. Different components may have different r
 Component boundaries should represent reusable behavior, semantic responsibility, domain responsibility, or interaction responsibility—not only the fact that a section looks visually separate. Avoid both giant monolithic components and micro-components with no meaningful responsibility.
 
 shadcn/ui is useful evidence for composability, inspectability, ownership, semantic variables, and accessible primitives—not a universal visual target.
+
+## Interaction and state decision matrix
+
+Choose an interaction pattern from interruption, context, content amount, persistence, and task continuity. Use inline disclosure when the related content belongs in the current flow; a popover or menu for brief local choice/action; a dialog for a focused consequential interruption; a drawer or side panel when background context should remain available during substantial secondary work; and navigation or a separate view when the state needs durable location or deep-linking. On narrow screens, reassess available space and comparison needs rather than converting every dialog to a sheet or every panel to a drawer.
+
+Keep state ownership explicit across the visual choice. Loading means pending work; empty means no relevant data; no-results means a query/filter found nothing; permission means access is unavailable; error means an operation failed; retry is recovery; success confirms completion; disabled means the action is unavailable. Do not collapse these into one generic state component.
+
+For each selected pattern, define relevant default, selected/expanded, disabled, loading, error, success, and recovery states, plus what persists when the pattern moves or transforms. Common AI failures include generic modal use, hiding recovery in a toast, losing active state in disclosure, and inventing a new component where an existing primitive already owns the behavior.

@@ -29,3 +29,33 @@ For each major region, choose from `keep`, `resize`, `reflow`, `reorder`, `stack
 Record the transformation concisely as desktop → intermediate → narrow behavior. Examples: sidebar → collapsible rail → drawer; filter toolbar → condensed controls → filter trigger and sheet; comparison table → selective columns or intentional horizontal scroll → row detail/disclosure. Do not convert every table to cards or every grid to a one-column stack.
 
 Responsive behavior also depends on available height, pointer/touch/keyboard input, text-size preferences, localization, reduced motion, contrast, resizable windows, performance, and content length. Test between nominal breakpoints and at 320px where applicable; verify long labels, larger text, multiline content, missing metadata, landscape, intentional overflow, focus order, and mobile page length.
+
+## Responsive transformation decision matrix
+
+### Problem
+
+A breakpoint can change dimensions without preserving the user's task, relationships, state, or discoverability. Decide the transformation from the experience that must survive, not from a generic mobile recipe.
+
+### Use when
+
+Any major region changes across available space: navigation, side panels, grids, tables, toolbars, forms, media, or contextual detail.
+
+### Decision factors
+
+First identify the primary task, information and actions that must remain available, context that must remain simultaneous, secondary content that may be disclosed, interaction state that must survive, existing product conventions, available width/height, content length and localization, pointer/touch/keyboard input, overflow, and text expansion.
+
+Then select only the transformations that fit the task: `KEEP`, `RESIZE`, `REFLOW`, `REORDER`, `WRAP`, `STACK`, `SCROLL`, `DISCLOSE`, `COLLAPSE`, `DRAWER`, `SHEET`, `SUBSTITUTE`, `MOVE`, `CONDENSE`, `PAGINATE`, or `HIDE`. `HIDE` requires strong justification and an accessible alternative where the information or action remains needed.
+
+### Transformation record
+
+Record the meaningful behavior as `Desktop → Intermediate width → Narrow/mobile`, or fewer stages when the available space does not create distinct behaviors. State what remains primary, what moves or becomes secondary, what state is preserved, and why the chosen option is preferable to simply shrinking and stacking.
+
+### Verification questions
+
+- Is functionality preserved and important information still discoverable?
+- Is selection, expansion, filtering, navigation, or active context preserved?
+- Do keyboard and touch interactions remain appropriate?
+- Does text expansion avoid clipping and preserve logical reading/focus order?
+- Is overflow intentional and usable rather than accidental?
+
+Implementation guidance provides options, not reusable visual templates. Product context, task, content, existing system behavior, and accessibility determine the result.

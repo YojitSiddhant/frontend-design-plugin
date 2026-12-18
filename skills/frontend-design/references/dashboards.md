@@ -21,3 +21,17 @@
 Do not force these patterns onto a simple marketing or commerce page.
 
 Operational surfaces should be checked for dashboard dilution: excessive card padding, repeated large gaps, unnecessary full-viewport sections, and mobile layouts that stack every control and metric into a long page. Preserve comparison and critical actions through selective disclosure, condensed toolbars, intentional scrolling, reordered KPIs, or drawers where the task supports it. Density should serve scanning and operation, not become a universal compactness rule.
+
+## Dashboard and toolbar adaptation
+
+Before adapting a dashboard, rank KPI importance, chart importance, control frequency, filter availability, primary operational actions, comparison needs, secondary panels, and drilldowns. Preserve the information and actions needed for the recurring task; do not create giant one-column cards merely because a narrow layout has fewer columns.
+
+For a toolbar containing search, filters, sort, view controls, primary or secondary actions, bulk actions, status, or date controls, decide which controls need persistent visibility, which can be condensed or disclosed, whether active filters remain visible and reversible, whether search remains prominent, and whether wrapping would create noise. Options include an inline toolbar, intentional wrapping, split rows, condensed controls, a horizontal strip, a filter trigger, drawer/sheet, menu, or progressive disclosure. These are options, not a universal mobile toolbar.
+
+### Verification questions
+
+- Are primary actions reachable without opening unnecessary layers?
+- Can users see that filters are active, inspect them, modify them, and clear/reset them?
+- Are bulk actions conditional and understandable?
+- Does the transformation preserve comparison, drilldown context, and manageable page length?
+- Are controls usable with keyboard, touch, larger text, and long labels?
