@@ -1,0 +1,13 @@
+{
+  "name": "frontend-design",
+  "displayName": "Frontend Design",
+  "version": "1.0.0",
+  "description": "Helps Claude audit, design, implement, and verify professional frontend interfaces with context-sensitive hierarchy, responsive behavior, accessibility, and purposeful aesthetics instead of arbitrary AI-generated patterns.",
+  "author": {
+    "name": "Siddhant Yojit"
+  },
+  "repository": "https://github.com/YojitSiddhant/frontend-design-plugin.git",
+  "skills": [
+    "./skills/"
+  ]
+}

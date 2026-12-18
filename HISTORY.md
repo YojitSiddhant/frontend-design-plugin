@@ -170,6 +170,19 @@ Validation passed for audit-first routing, workflow responsibilities and boundar
 
 # Frontend Design Plugin v1 — READY
 
+## Phase 2A–2B — Claude Plugin Packaging
+
+The v1 engine was audited against Anthropic's current Claude plugin and skill specifications, then given the minimum installable-plugin packaging. The existing references and workflows remain unchanged. The package now uses a Claude plugin manifest, `1.0.0` metadata, and explicit skill frontmatter for automatic discovery while preserving the lightweight router and automatic model invocation. The plugin remains knowledge/skill-only without commands, agents, hooks, MCP servers, connectors, scripts, credentials, or network capabilities.
+
+Affected files:
+
+```text
+.claude-plugin/plugin.json
+skills/frontend-design/SKILL.md
+```
+
+The manifest passed `claude plugin validate`. Distributable ZIP creation and cross-surface upload/runtime testing remain Phase 2C work.
+
 ## Major Architectural Decisions
 
 1. The plugin teaches design reasoning, not a fixed aesthetic.

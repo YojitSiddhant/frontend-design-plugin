@@ -1,3 +1,8 @@
+---
+name: frontend-design
+description: Audit, design, implement, and verify professional frontend interfaces and UI/UX improvements. Use for frontend redesigns, dashboards, admin and CRM interfaces, websites, responsive work, component and interface design, visual audits, approved UI implementation, and frontend verification; do not use for unrelated programming tasks.
+---
+
 # Frontend Design Skill
 
 The primary frontend-design skill and operational router for producing professional, context-sensitive frontend work: **AI-generated frontend code without AI-generated aesthetics.** It supports existing and new websites, dashboards, CRM/admin tools, marketplaces, ecommerce, booking, forms, settings, analytics, productivity, document, search/discovery, and operational interfaces without imposing one visual style.
