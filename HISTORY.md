@@ -180,6 +180,10 @@ Research basis: current first-party guidance from GitHub Primer, Atlassian Desig
 
 Added compact, decision-oriented implementation matrices to the existing canonical references for responsive transformations, data-interface adaptation, interaction/state selection, and dashboard toolbar/filter adaptation. No new pattern layer or copied source code was introduced; the existing Audit → Design → Implementation → Verification architecture remains unchanged.
 
+## V1.1.0 — Official version alignment (2026-12-18)
+
+The validated V1.1 state is officially identified as plugin version `1.1.0`, covering semantic whitespace/density hardening, pill/tag/badge/radius discipline, structural responsive reasoning, implementation-intelligence decision matrices, responsive transformation decisions, data-interface adaptation, interaction/state decisions, and dashboard toolbar/filter adaptation.
+
 ## Phase 2A–2B — Claude Plugin Packaging
 
 The v1 engine was audited against Anthropic's current Claude plugin and skill specifications, then given the minimum installable-plugin packaging. The existing references and workflows remain unchanged. The package now uses a Claude plugin manifest, `1.0.0` metadata, and explicit skill frontmatter for automatic discovery while preserving the lightweight router and automatic model invocation. The plugin remains knowledge/skill-only without commands, agents, hooks, MCP servers, connectors, scripts, credentials, or network capabilities.

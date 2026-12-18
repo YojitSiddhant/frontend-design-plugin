@@ -32,4 +32,4 @@ The plugin uses this research as guidance and does not copy external products or
 
 ## Current status
 
-**v1 candidate — knowledge and workflow architecture complete; final validation pending.**
+**v1.1.0 — validated knowledge and workflow architecture complete.**

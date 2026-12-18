@@ -35,10 +35,9 @@ The skill router selects the necessary workflow stages and specialized reference
 - Knowledge foundation complete.
 - Four workflows complete.
 - Final whole-plugin audit completed.
-- Audit verdict: `READY WITH TARGETED FIXES`.
-- This correction addresses the stale routing and documentation findings.
-- Final read-only validation remains before declaring v1 complete.
+- V1.1 quality hardening and implementation-intelligence refinement completed.
+- Official plugin version: `1.1.0`.
 
 ## Future development
 
-Future enhancements are optional and should follow the completed architecture. No additional research phase is required for the current v1 candidate.
+Future enhancements are optional and should follow the completed architecture. No additional research phase is required for the current v1.1.0 state.
