@@ -4,9 +4,12 @@ Before modifying this repository, every Codex, Claude, or other AI agent MUST re
 
 1. `AGENTS.md`
 2. `HISTORY.md`
-3. `skills/frontend-design/SKILL.md`
+3. `GIT-HISTORY.md`
+4. `skills/frontend-design/SKILL.md`
 
 Then read the relevant workflow and reference files for the requested task. Do not begin modifications before understanding those files.
+
+Future Codex, Claude, and other AI agents must read all four files before making material repository changes.
 
 ## Project Identity
 
@@ -78,23 +81,31 @@ External sources provide transferable principles, not templates. Use `skills/fro
 
 ## Change Discipline
 
-Before changing plugin architecture:
+Before any material change:
 
-1. Read the canonical files.
-2. Audit the problem and identify why current guidance is insufficient.
-3. Make the smallest coherent change in the canonical home of the rule.
-4. Check downstream workflow implications and contradictions.
-5. Run `git diff --check` and report exact files changed.
+1. Read `AGENTS.md`.
+2. Read `HISTORY.md`.
+3. Read `GIT-HISTORY.md`.
+4. Read `skills/frontend-design/SKILL.md`.
+5. Read relevant workflow and reference files.
+6. Inspect current Git status and history where relevant.
+7. Audit the problem and identify why current guidance is insufficient.
+8. Make the smallest coherent change in the canonical home of the rule.
+9. Check downstream workflow implications and contradictions.
+10. Verify the result, run `git diff --check`, and report exact files changed.
 
 Do not perform broad cleanup or rewrite approved architecture because another style is preferred.
 
 When a future material change affects architecture, the knowledge base, workflows, or research foundation, update `HISTORY.md` with the date, change, reason, affected files, and source/research basis where applicable. Do not record trivial typo or formatting changes; `HISTORY.md` is curated architectural history, not a raw Git log.
+
+Update `GIT-HISTORY.md` when a material change is actually committed, or when branch, release, tag, version, or deployment evidence materially changes. Keep Git evidence distinct from architectural history and do not turn either file into a raw changelog.
 
 ## Canonical File Map
 
 - `README.md` — public project overview.
 - `AGENTS.md` — permanent instructions for AI agents.
 - `HISTORY.md` — curated project, research, and architectural history.
+- `GIT-HISTORY.md` — curated Git evolution and material commit, release, and deployment history.
 - `docs/development-plan.md` — development phases and project status.
 - `skills/frontend-design/SKILL.md` — main skill/router.
 - `skills/frontend-design/references/` — canonical specialized design knowledge.
