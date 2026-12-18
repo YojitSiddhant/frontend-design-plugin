@@ -54,4 +54,6 @@ Before creating a card or container, ask whether the content is an independent o
 
 Use a coherent product shape language. Different components may have different radii; pills should usually communicate a compact filter, category, status, or toggle role. Do not round every container automatically. Elevation belongs primarily to menus, popovers, dialogs, drawers, and other genuinely floating layers.
 
+Component boundaries should represent reusable behavior, semantic responsibility, domain responsibility, or interaction responsibility—not only the fact that a section looks visually separate. Avoid both giant monolithic components and micro-components with no meaningful responsibility.
+
 shadcn/ui is useful evidence for composability, inspectability, ownership, semantic variables, and accessible primitives—not a universal visual target.

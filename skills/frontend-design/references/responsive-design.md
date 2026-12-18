@@ -19,3 +19,5 @@ Responsive design is content prioritization and structural transformation, not s
 - Use expanded desktop space for useful parallel work or denser information when the task benefits from it; do not stretch mobile controls to fill a desktop pane.
 
 Responsive choices belong to the product context: storefront browsing, dense CRM work, booking, and document workflows have different priorities.
+
+Reject “desktop layout, proportionally shrunk.” Ask what remains, moves, stacks, scrolls, becomes a drawer or menu, is progressively disclosed, disappears, or must stay immediately accessible. Desktop may support simultaneous work; mobile may require a sequential interaction model.

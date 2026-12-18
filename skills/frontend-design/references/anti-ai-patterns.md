@@ -6,7 +6,7 @@ Do not ban a visual treatment because it exists. Ask: does it improve hierarchy,
 
 ## Common smells
 
-For each smell, first check product context and content purpose:
+For each smell, first check product context and content purpose. The correct rule is not “never use it”; the rule is “justify the decision.”
 
 - **Card soup / excessive containers:** fragments relationships and makes every datum compete. Use sections, rows, spacing, or a selective surface; cards remain useful for bounded settings, summaries, or products.
 - **Excessive pills, badges, and rounded corners:** makes status and actions visually loud and interchangeable. Reserve them for compact status, category, count, or genuinely round controls.
@@ -24,6 +24,20 @@ These are review prompts, not rigid prohibitions. See `design-principles.md`, `d
 ## Design-system discipline
 
 AI-looking interfaces often result from independent local decisions: arbitrary radius, spacing, colors, action emphasis, icons, gradients, states, dialogs, and one-off components. Use semantic roles, tokens, component purpose, explicit states, reusable behavior, accessibility, content standards, responsive rules, and controlled extension to remove arbitrary variation while preserving intentional variation from product context.
+
+## Decision prompts
+
+- **Card/container:** What independent object, interaction boundary, grouping, or layer does it represent?
+- **Gradient/color:** What brand, semantic, hierarchy, campaign, or conceptual purpose does it serve?
+- **Pill/radius:** Is it a meaningful filter, tag, status, toggle, or coherent shape-language decision?
+- **Large type:** Does the content deserve dominant emphasis?
+- **Shadow/elevation:** What spatial relationship does it communicate?
+- **Icon:** Does it improve recognition, or merely fill space?
+- **Whitespace:** Does it improve grouping, focus, pacing, or readability?
+- **Motion:** What change or spatial relationship does it explain?
+- **Badge/statistic:** Does it communicate real status, category, evidence, or value?
+
+If removing the treatment does not reduce meaning or task quality, prefer the simpler structural solution.
 
 ## Pre-approval review
 
