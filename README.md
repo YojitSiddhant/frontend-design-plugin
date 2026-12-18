@@ -2,19 +2,34 @@
 
 ## Objective
 
-Build a future Claude/Codex plugin that helps AI create professional, human-designed-looking React and Next.js websites and dashboards.
+A frontend-design reasoning skill/plugin for producing professional, context-sensitive React and Next.js frontend work without generic AI-generated aesthetics.
 
 ## Core philosophy
 
-**AI-generated frontend code without AI-generated aesthetics.** The plugin will promote purposeful, restrained, accessible design and actively avoid stereotypical AI-generated frontend patterns.
+**AI-generated frontend code without AI-generated aesthetics.** The plugin prioritizes user tasks, hierarchy, reuse, accessibility, responsive transformation, and purposeful visual decisions over formulaic styling.
 
-## High-level architecture
+## Architecture
 
-- `skills/frontend-design/SKILL.md` — primary skill and router.
-- `skills/frontend-design/references/` — curated design principles and domain guidance.
-- `skills/frontend-design/workflows/` — audit, design, implementation, and verification workflows.
+The plugin has a knowledge/reference layer and an operational workflow layer:
+
+- `skills/frontend-design/SKILL.md` — lightweight skill entry point and router.
+- `skills/frontend-design/references/` — specialized guidance for principles, anti-AI reasoning, typography, spacing, responsive design, components, dashboards, websites, forms, tables, navigation, accessibility, and research provenance.
+- `skills/frontend-design/workflows/` — the four operational stages: `Audit → Design → Implementation → Verification`.
 - `docs/` — project development documentation.
+
+For existing products, the process inspects and preserves valid context, behavior, and design language before redesigning. New products establish foundations contextually rather than using generic templates.
+
+## Research foundation
+
+Completed research and synthesis:
+
+- **Phase 1A** — open-source frontend repository research.
+- **Phase 1B** — production website study.
+- **Phase 1C** — professional design-system study.
+- **Phase 1D** — internal synthesis of the preceding research.
+
+The plugin uses this research as guidance and does not copy external products or systems.
 
 ## Current status
 
-Foundation only: the folder structure and minimal placeholders are in place. Design research, knowledge-base development, and implementation are future phases.
+**v1 candidate — knowledge and workflow architecture complete; final validation pending.**
