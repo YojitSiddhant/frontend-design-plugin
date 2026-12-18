@@ -42,3 +42,16 @@ These official sources provide formal guidance and reasoning, not visual templat
 - [Atlassian Design System](https://atlassian.design/) — decision tokens, spacing and optical adjustment, grids, content quality, inclusive language, accessibility, reusable components, and consistency across complex teamwork products.
 
 The generalizable contribution is the reasoning behind semantic roles, predictable behavior, states, accessibility, and controlled extension. Exact palettes, scales, dimensions, breakpoints, component implementations, and brand conventions remain system-specific.
+
+## Phase 2 — Responsive, spacing, and shape hardening sources
+
+### First-party guidance
+
+- [GitHub Primer foundations](https://primer.style/product/getting-started/foundations/) — responsive experiences adapt to device and user preferences; layout, responsive primitives, labels, and contextual metadata.
+- [Atlassian spacing](https://atlassian.design/foundations/spacing/) and [layout primitives](https://atlassian.design/foundations/spacing/primitives) — constrained scales, proximity, hierarchy, rhythm, optical adjustment, and composable layout.
+- [IBM Carbon spacing](https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview) — component versus layout spacing, stack primitives, density, and breakpoint adjustments.
+- [Apple HIG layout](https://developer.apple.com/design/human-interface-guidelines/layout) — grouping, alignment, progressive disclosure, available-space adaptation, text-size changes, localization, and preserving functionality across size classes.
+
+### Secondary agent-oriented reference
+
+- [Design System Skills](https://github.com/dylantarre/design-system-skills) — implementation reference for spacing, radius, breakpoints, responsive typography, layout primitives, and accessibility. It is not treated as equivalent authority to the first-party sources, and its architecture is not copied.

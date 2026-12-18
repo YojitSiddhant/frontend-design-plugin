@@ -168,3 +168,5 @@ Why the implementation passes or fails.
 ## Completion test
 
 Before declaring completion, confirm that the original request and explicit constraints were traced, the final diff and preservation requirements were checked, relevant behavior and states were tested, visual and responsive behavior were inspected, accessibility and anti-AI gates were run, fabricated data and backend expansion were checked, technical checks were proportional, evidence is separated from inference, failures are routed correctly, and limitations are explicit.
+
+Large empty regions need a documented purpose; related content must not be separated accidentally; mobile must not inherit unjustified desktop spacing; every pill needs a semantic/product reason; `rounded-full` and nested rounded surfaces must remain coherent; tags must not create cognitive noise; and responsive behavior must be structural rather than mechanical stacking. Mark each result `Verified`, `Inferred`, `Needs manual verification`, or `Not verified`.

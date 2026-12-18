@@ -17,6 +17,8 @@ Product grids, images, price, variants, search, cart access, and purchase action
 
 Do not assume every website needs a giant centered hero, gradients, or excessive whitespace.
 
+For marketing and portfolio surfaces, treat large whitespace as pacing only when it supports story, focus, imagery, or a meaningful decision. Audit hero height, repeated section gaps, mobile inheritance, fixed-height media, and pill walls of skills or technologies. Preserve expressive composition while adapting hero media, navigation, project grids, testimonials, contact sections, and footer structure rather than stacking every desktop block with the same large spacing.
+
 ## Surface context
 
 Marketing pages should not automatically look like dashboards. Discovery interfaces should not be forced into enterprise tables, and dashboards should not inherit marketing-page whitespace. Context wins.

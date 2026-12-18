@@ -171,3 +171,5 @@ What `verification.md` must specifically inspect.
 ## Completion test
 
 Before handoff, confirm that the approved contract and user constraints were implemented, business behavior and scope were preserved, reuse preceded invention, semantic tokens were used, states/responsive/accessibility requirements exist, the anti-AI gate passed, focused checks ran, the diff was reviewed, and all remaining uncertainty is explicit for verification.
+
+Inspect arbitrary large spacing, unnecessary `min-h-screen` or fixed heights, duplicated gaps, repeated `rounded-full`, and missed token reuse. Confirm the approved transformation is real at intermediate widths: navigation, filters, tables, toolbars, cards, typography, overflow, touch behavior, and functional parity adapt as specified.

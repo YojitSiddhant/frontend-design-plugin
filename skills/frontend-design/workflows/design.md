@@ -177,3 +177,5 @@ Change, preserve, reuse, structure, interaction, states, responsive rules, acces
 Before approving the design, confirm that it solves the user’s request, respects the audit, preserves valid existing design, makes the primary task clear, establishes hierarchy and density, reuses components, justifies new components and boundaries, defines actions and states, specifies responsive and accessible behavior, rejects arbitrary decoration, allows product-specific variation, and gives implementation precise boundaries.
 
 Do not write production code. Small pseudo-structure is allowed only to clarify composition. Detailed implementation belongs in `implementation.md`.
+
+Record task-driven density, section rhythm, grouping, internal versus external spacing, token reuse, and meaningful desktop/mobile spacing differences. Record radius roles and the semantic justification for tags, statuses, filters, badges, or capsules. For each major region, record desktop → intermediate → narrow transformation and why content is kept, reordered, disclosed, scrolled, substituted, or hidden.

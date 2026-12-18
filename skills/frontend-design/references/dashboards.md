@@ -19,3 +19,5 @@
 - Documents: explicit status, recipients, signing actions, and contextual review.
 
 Do not force these patterns onto a simple marketing or commerce page.
+
+Operational surfaces should be checked for dashboard dilution: excessive card padding, repeated large gaps, unnecessary full-viewport sections, and mobile layouts that stack every control and metric into a long page. Preserve comparison and critical actions through selective disclosure, condensed toolbars, intentional scrolling, reordered KPIs, or drawers where the task supports it. Density should serve scanning and operation, not become a universal compactness rule.

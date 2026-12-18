@@ -158,3 +158,5 @@ Exact next-phase boundaries, without replacement code.
 ## Completion test
 
 Before finishing, confirm that the audit understood the task, stayed within scope, inspected ownership and existing conventions, identified reuse, considered states/responsiveness/accessibility, distinguished intentional design from defects, used evidence, named preservation constraints, avoided implementation, and is concise enough to act on.
+
+Also inspect unjustified large gaps, hero/min-height/fixed-height use, card inflation, compounded spacing, semantic proximity, mobile spacing inheritance, and page-length impact. Inspect `rounded-full`, tag/chip/badge proliferation, semantic role, radius hierarchy, nested rounded surfaces, and mobile wrapping. Record responsive transformations—not just breakpoints—for navigation, tables, filters, toolbars, typography, overflow, touch, text scaling, and functional parity.

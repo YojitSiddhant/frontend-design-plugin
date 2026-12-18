@@ -170,6 +170,12 @@ Validation passed for audit-first routing, workflow responsibilities and boundar
 
 # Frontend Design Plugin v1 — READY
 
+## V1.1 — Quality hardening (2026-12-18)
+
+The plugin received a targeted evidence-based hardening pass for semantic whitespace, pill/radius discipline, and adaptive responsive behavior. Existing architecture and lifecycle were preserved. Canonical references now operationalize whitespace inflation detection, semantic capsule tests, role-based radius, adaptive transformations, intermediate-width testing, text/input preference resilience, and contextual density. Audit, Design, Implementation, and Verification now carry explicit quality gates, with responsive/spacing guidance added for websites and dashboards.
+
+Research basis: current first-party guidance from GitHub Primer, Atlassian Design System, IBM Carbon, and Apple Human Interface Guidelines, plus the secondary Design System Skills reference. See `references/reference-sources.md`.
+
 ## Phase 2A–2B — Claude Plugin Packaging
 
 The v1 engine was audited against Anthropic's current Claude plugin and skill specifications, then given the minimum installable-plugin packaging. The existing references and workflows remain unchanged. The package now uses a Claude plugin manifest, `1.0.0` metadata, and explicit skill frontmatter for automatic discovery while preserving the lightweight router and automatic model invocation. The plugin remains knowledge/skill-only without commands, agents, hooks, MCP servers, connectors, scripts, credentials, or network capabilities.

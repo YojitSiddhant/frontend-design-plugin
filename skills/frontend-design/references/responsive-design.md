@@ -21,3 +21,11 @@ Responsive design is content prioritization and structural transformation, not s
 Responsive choices belong to the product context: storefront browsing, dense CRM work, booking, and document workflows have different priorities.
 
 Reject “desktop layout, proportionally shrunk.” Ask what remains, moves, stacks, scrolls, becomes a drawer or menu, is progressively disclosed, disappears, or must stay immediately accessible. Desktop may support simultaneous work; mobile may require a sequential interaction model.
+
+## Adaptive transformation contract
+
+For each major region, choose from `keep`, `resize`, `reflow`, `reorder`, `stack`, `wrap`, `scroll`, `collapse`, `disclose`, `move`, `condense`, `paginate`, `drawer/sheet`, `menu`, `substitute`, or `hide`. Choose from the task and content—not a breakpoint recipe. `Hide` requires an accessible alternative or a clear nonessential role.
+
+Record the transformation concisely as desktop → intermediate → narrow behavior. Examples: sidebar → collapsible rail → drawer; filter toolbar → condensed controls → filter trigger and sheet; comparison table → selective columns or intentional horizontal scroll → row detail/disclosure. Do not convert every table to cards or every grid to a one-column stack.
+
+Responsive behavior also depends on available height, pointer/touch/keyboard input, text-size preferences, localization, reduced motion, contrast, resizable windows, performance, and content length. Test between nominal breakpoints and at 320px where applicable; verify long labels, larger text, multiline content, missing metadata, landscape, intentional overflow, focus order, and mobile page length.

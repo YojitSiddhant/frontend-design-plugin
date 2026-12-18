@@ -49,3 +49,9 @@ If removing the treatment does not reduce meaning or task quality, prefer the si
 - Does the mobile layout structurally adapt?
 - Does the result feel specific to this product without imitating another brand?
 - Could any decorative element be removed without losing meaning?
+
+## Pill, tag, and radius discipline
+
+Capsule geometry is a semantic component treatment, not a default polish layer. Before using `rounded-full`, identify whether the element is actually a tag, status, compact filter, selected value, removable token, badge/lozenge, or an established product-specific control. Ordinary navigation, headings, metadata, technologies, skills, and buttons should not become pills merely because the shape looks finished.
+
+Distinguish tags, statuses, badges/counts, filters, buttons, navigation, metadata, and plain text. Tags should improve recognition, categorization, or navigation; a wall of tags creates cognitive noise. Audit repeated `rounded-full`, capsule controls, decorative badges, pill-on-card-on-rounded-container nesting, mobile wrapping, and visually indistinguishable filters/actions. Review radius by role rather than rounding every surface. If removing a pill does not reduce meaning or task quality, prefer typography, spacing, alignment, a row, divider, or restrained radius.
