@@ -13,6 +13,7 @@ Responsive design is content prioritization and structural transformation, not s
 - Make dialogs and side panels viewport-aware, with usable scrolling and clear close/focus behavior.
 - Adjust typography and spacing selectively; do not uniformly compress everything.
 - Hide, move, or progressively disclose secondary information only after identifying its role.
+- Responsive transformation must preserve important content and task capability. `Hide` requires explicit justification, a genuinely nonessential role, or an accessible equivalent; narrow width alone is not authorization to remove content, actions, filters, or destinations.
 - Test long labels, overflow, loading, empty, error, and keyboard states at narrow widths.
 - Decide explicitly what remains primary, what navigation transforms, what moves or disappears, what stacks, how grids and tables change, how imagery crops, and how typography, spacing, and touch targets adjust.
 - Test more than viewport widths: larger text, longer labels, localization, multiline content, orientation, safe areas where relevant, touch, pointer, and keyboard input.

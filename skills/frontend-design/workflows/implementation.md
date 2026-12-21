@@ -40,6 +40,8 @@ Do not perform unrelated cleanup, broad refactors, library migrations, architect
 
 Protect existing API calls, data mapping, permissions, roles, business logic, validation, routing, state transitions, analytics, filtering, sorting, pagination, forms, submissions, confirmations, and loading/error behavior unless the contract explicitly changes them.
 
+Treat the preservation contract as a permission boundary: visual simplification is not permission to delete content, routes, sections, navigation destinations, controls, datasets, workflows, or responsive capability. Preserve content that seems redundant and report a separate recommendation. Do not introduce decorative page/large-section backgrounds in new light mode without documented justification.
+
 Preserve the project’s own semantic tokens, CSS variables, themes, typography, spacing, radius, elevation, colors, breakpoints, utilities, and component variants. Do not import Apple, Material, Carbon, Atlassian, shadcn, or production-site aesthetics.
 
 When tokens exist, follow:

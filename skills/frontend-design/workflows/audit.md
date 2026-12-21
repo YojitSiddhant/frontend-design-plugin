@@ -14,6 +14,8 @@ During this workflow, do not edit code, change tokens, install dependencies, int
 
 State exactly what is being audited: component, section, page, feature, workflow, breakpoint, related screens, or whole frontend. Do not expand scope silently. Inspect adjacent/shared code only when needed to explain the requested surface.
 
+For an existing redesign, distinguish visual redesign from product/content scope change. Build a proportional preservation inventory of relevant routes/pages, sections/content, navigation destinations, actions, forms, filters/search, data-backed UI, workflows, integrations, states, permissions-related UI, and responsive capability. Record intentional canvas/background language and light/dark mode.
+
 Load `design-principles.md` and `anti-ai-patterns.md`, then load only relevant specialized references such as `components.md`, `responsive-design.md`, `typography.md`, `spacing-layout.md`, `navigation.md`, `forms.md`, `tables.md`, `dashboards.md`, `websites.md`, and `accessibility.md`.
 
 ## 2. Classify the context

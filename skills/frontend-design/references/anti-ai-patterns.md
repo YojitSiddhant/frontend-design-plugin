@@ -18,6 +18,9 @@ For each smell, first check product context and content purpose. The correct rul
 - **Excessive whitespace:** can hide relationships and reduce useful density. Use whitespace to group and prioritize, not to make every screen feel like a landing page.
 - **Generic SaaS dashboard composition:** imports a familiar shell without understanding the product. Derive landmarks, navigation, and content structures from the user's workflow.
 - **Decorative motion:** distracts when it does not explain a state change. Keep motion short, reversible, and respectful of reduced-motion preferences.
+- **Destructive simplification:** removes useful content or functionality to make a redesign look cleaner. Preserve product scope and recommend reductions separately.
+- **Decorative background invention / premium beige syndrome:** adds cream, beige, warm-white, pastel, tinted, or gradient page/section surfaces without user, brand, semantic, functional, or accessibility justification. In new light-mode work, use a white canvas by default.
+- **Alternating section-color template:** cycles white and tinted bands to manufacture hierarchy. Prefer structural hierarchy; preserve an intentional existing system.
 
 These are review prompts, not rigid prohibitions. See `design-principles.md`, `dashboards.md`, and `websites.md` for context-specific exceptions.
 
@@ -29,6 +32,7 @@ AI-looking interfaces often result from independent local decisions: arbitrary r
 
 - **Card/container:** What independent object, interaction boundary, grouping, or layer does it represent?
 - **Gradient/color:** What brand, semantic, hierarchy, campaign, or conceptual purpose does it serve?
+- **Page background:** Is this an intentional existing or explicitly requested surface, or is it merely decorative? If new light mode, why is it not white?
 - **Pill/radius:** Is it a meaningful filter, tag, status, toggle, or coherent shape-language decision?
 - **Large type:** Does the content deserve dominant emphasis?
 - **Shadow/elevation:** What spatial relationship does it communicate?

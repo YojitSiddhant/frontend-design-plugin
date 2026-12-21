@@ -41,6 +41,8 @@ If scope or preservation constraints are violated, fail or route the issue befor
 
 Confirm protected desktop behavior, business logic, APIs, data mapping, permissions, content, colors, typography, navigation, filters, sorting, forms, tables, existing component patterns, and unrelated pages remain unchanged where required.
 
+For a substantial redesign, compare the relevant before/after preservation inventory. Check routes/pages, meaningful sections/content, navigation destinations, actions, forms, filters/search, links, data-backed UI, workflows, integrations, states, permissions-related UI, and responsive capability. Counts can support large-surface traceability but are not mandatory for tiny changes. Any meaningful item removed, hidden, truncated, or reduced without explicit authorization is a preservation regression and normally blocks `PASS`.
+
 Test relevant actions: navigation, submission, search, filtering, sorting, pagination, selection, tabs, overlays, save/cancel, destructive confirmation, retry, keyboard activation, and state transitions. Verify that visual changes did not break behavior.
 
 ## 5. Verify rendered hierarchy, density, and structure
@@ -79,6 +81,8 @@ When layout behavior changed, test representative widths around actual transitio
 
 At each relevant width verify that the primary task remains accessible, content does not clip, controls do not overlap, text remains readable, navigation transforms correctly, tables remain usable, overlays fit, actions remain reachable, scrolling is intentional, hidden content is appropriately hidden, and content order remains logical.
 
+Treat hiding as high scrutiny: narrow width alone is not sufficient justification. Confirm important content and actions remain reachable through reflow, disclosure, scrolling, drawers/sheets, menus, or an equivalent path.
+
 Specifically look for half-visible cards, horizontal overflow, clipped text, fixed-height failures, crowded controls, broken swipe areas, inaccessible navigation, modal/drawer overflow, and keyboard/input overlap. Test long labels, multiline content, localization-like expansion, larger text, missing optional metadata, and reflow where practical.
 
 ## 8. Verify accessibility and motion
@@ -92,6 +96,8 @@ If motion exists, confirm that it communicates meaningful state or spatial chang
 ## 9. Run the anti-AI and data-safety gates
 
 Review the implemented result for newly introduced card soup, nested containers, excessive pills/radius, arbitrary gradients, pastel overload, giant meaningless type, shadows/glow/glass, icon spam, decorative badges, fake metrics, excessive whitespace, generic SaaS composition, unnecessary centered layouts, and decorative motion.
+
+Also fail or route for review invented decorative page/large-section backgrounds in light mode without user, brand, semantic, functional, readability, or strong product-convention justification. Reject alternating white/beige/cream/pastel/tinted bands used only to manufacture hierarchy; preserve intentional existing backgrounds, dark mode, semantic component surfaces, and accessibility-required contrast.
 
 For each suspicious treatment ask whether it has a functional, semantic, structural, interaction, or brand purpose. Flag or fail only when the justification is absent; do not fail intentional product-specific design.
 

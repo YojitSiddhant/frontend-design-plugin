@@ -51,7 +51,17 @@ Visual novelty must not override task clarity, accessibility, interaction correc
 
 ## Existing versus new projects
 
-For an existing project, audit first, preserve its tokens and component language, reuse established patterns, and minimize unrelated redesign. For a new project, establish tokens, type roles, spacing, primitives, states, and responsive conventions from product and task context; never begin from a generic SaaS aesthetic.
+For an existing project, audit first, preserve its tokens and component language, reuse established patterns, and minimize unrelated redesign. A visual redesign changes presentation; it does not authorize a product or content-scope change. Preserve routes, pages, meaningful sections/content, navigation destinations, actions, data, workflows, integrations, states, permissions-related UI, and mobile/desktop capability unless the user explicitly authorizes removal or reduction.
+
+### Content & feature preservation contract
+
+Before a substantial existing-product redesign, inventory the relevant surface proportionally: routes/pages, sections and content blocks, navigation destinations, forms, CTAs/links, interactive controls, filters/search, tables, data-backed UI, workflows, integrations, states, permissions, and responsive-specific capability. A small component change needs only a local inventory; a whole portfolio or dashboard needs the relevant product surface.
+
+Record this as a binding contract. Restyling, regrouping, reordering, disclosure, and presentation-only consolidation are allowed when behavior and information remain reachable. Deletion, truncation, dataset reduction, hiding essential content, or removing functionality is out of scope by default. If removal seems beneficial, preserve it and make a separate recommendation clearly labeled as such. Visual simplification must never silently become product simplification.
+
+For new light-mode work without an established brand direction, use `#ffffff` (or the semantic true-white canvas token) as the page/canvas default. For an existing product, preserve an intentional established canvas/background system unless the user requests a change.
+
+Non-white page or large-section surfaces require a real justification: explicit user direction, existing brand/design language, an existing semantic token, dark mode, functional state, product convention, media/readability need, or hierarchy that structure cannot solve. “Premium,” “modern,” “warm,” or “visual interest” alone is insufficient. Prefer typography, spacing, alignment, grouping, borders, dividers, composition, and whitespace before inventing decorative surfaces. This does not prohibit semantic component surfaces such as inputs, code, tables, overlays, charts, status states, or media containers, and accessibility outranks the default.
 
 ## Product and surface context
 

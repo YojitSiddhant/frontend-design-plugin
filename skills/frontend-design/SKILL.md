@@ -26,6 +26,8 @@ Route proportionally: audit first for existing UI redesign; audit and stop for a
 
 - Put the user task before decoration and hierarchy before styling.
 - Preserve valid existing behavior and design language; reuse existing components and tokens before inventing new ones.
+- A redesign changes presentation, not product scope: establish a proportional content/feature preservation contract before substantial existing-product work, and treat unauthorized deletion as a verification failure.
+- In new light-mode work, use a white page canvas by default; preserve intentional existing backgrounds, dark mode, semantic component surfaces, and accessibility requirements.
 - Make semantic decisions and use contextual density; sparse is not automatically premium and dense is not automatically cluttered.
 - Treat responsive behavior as structural transformation, not shrink-only behavior.
 - Treat accessibility, states, feedback, and recovery as part of design throughout the lifecycle.

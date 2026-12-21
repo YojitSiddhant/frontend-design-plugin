@@ -244,3 +244,7 @@ Before materially changing the plugin:
 10. Update `HISTORY.md` for material changes.
 
 History is curated and should evolve with meaningful architectural, research, or workflow changes. It is not a raw Git log and should not record trivial formatting changes.
+
+## V1.2.0 — Preservation and background safety upgrade (2026-12-21)
+
+Strengthened the existing Audit → Design → Implementation → Verification architecture with a proportional content & feature preservation contract, an explicit visual-redesign versus product-scope boundary, responsive reachability requirements, and before/after verification that treats unauthorized meaningful deletion as a regression. Added a white light-mode canvas default for new work, restrictions on invented decorative page/large-section backgrounds, and exceptions for explicit user direction, existing brand language, dark mode, semantic component surfaces, and accessibility.

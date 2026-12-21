@@ -41,7 +41,9 @@ If explicit requirements conflict, surface the conflict rather than guessing. In
 
 ## 3. Write the preservation contract
 
-Before proposing changes, record what remains unchanged: business logic, APIs, permissions, data, content, brand colors, typography, tokens, component library, navigation, workflows, desktop behavior, shared components, spacing language, and interaction patterns. Treat this contract as binding implementation input.
+Before proposing changes, record what remains unchanged: business logic, APIs, permissions, data, routes/pages, meaningful content/sections, brand colors, typography, tokens, component library, navigation, actions, forms, filters/search, workflows, desktop behavior, shared components, spacing language, and interaction patterns. Treat this contract as binding implementation input. A redesign does not authorize deletion, dataset reduction, truncation, or functionality removal; preserve questionable items and make separate recommendations.
+
+For new light-mode work without brand direction, use a white page/canvas by default. For existing products, preserve intentional backgrounds and dark mode. Any new non-white page/large-section surface needs a user, brand, semantic, functional, readability, or strong product-convention reason; try structural hierarchy first. Component surfaces remain semantic and accessibility-led.
 
 ## 4. Understand task and context
 
