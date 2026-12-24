@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: Audit, design, implement, and verify professional frontend interfaces and UI/UX improvements. Use for frontend redesigns, dashboards, admin and CRM interfaces, websites, responsive work, component and interface design, visual audits, approved UI implementation, and frontend verification; do not use for unrelated programming tasks.
+description: Design intelligence for any change to visible UI or user interaction. Use whenever creating, modifying, styling, fixing, or verifying frontend UI — websites, web apps, landing pages, portfolios, dashboards, admin/CRM, ecommerce, docs; components, sections, layout, CSS/Tailwind, typography, spacing, color, navigation, forms, tables, dialogs/drawers, responsive/mobile, accessibility, UI bugs, design-system work, features with UI, and follow-up tweaks to earlier UI work — even when the skill is not named. Not for backend-only, database, API-only, infrastructure, deployment, Git, or docs-only tasks.
 ---
 
 # Frontend Design Skill
@@ -21,6 +21,22 @@ Use the lifecycle **Audit → Design → Implementation → Verification**:
 - **Verification** — use `workflows/verification.md` to trace requirements through the result and verify preservation, functionality, rendered UI where possible, responsive behavior, states, accessibility, anti-AI constraints, regressions, and proportional technical checks. Issue `PASS`, `PASS WITH NOTES`, or `FAIL`.
 
 Route proportionally: audit first for existing UI redesign; audit and stop for an audit-only request; use audit reasoning plus design and stop for design direction; use implementation with valid prior contracts for implementation requests, followed by verification where appropriate; and use verification directly when an existing implementation is being checked. Do not repeat valid prior-stage work or skip required reasoning. New projects need only the contextual audit/reasoning necessary to establish foundations before Design → Implementation → Verification.
+
+## Proportional execution
+
+Match process to the size of the change; do not force a full audit for a minor adjustment.
+
+- **Small change** (one control, style, spacing, copy, or bug): inspect the affected component and its immediate context, load only the relevant reference, preserve everything around it, implement, and verify the change focused at relevant widths and states.
+- **Section or feature:** audit the affected surface, apply the relevant references, preserve surrounding functionality, and verify states, responsiveness, and accessibility for that scope.
+- **Substantial redesign or new frontend:** run the full lifecycle with the preservation contract where applicable.
+
+For mixed tasks, apply this skill only to the frontend scope.
+
+## Continuity and user direction
+
+Once this skill has guided frontend work in a conversation, keep applying it to every later frontend change there—"change this button", "reduce the whitespace", "add a section", "fix mobile"—without the user re-invoking it. Treat earlier decisions (tokens, components, type, spacing, density, color, responsive behavior) as the established system: reuse them, stay consistent, preserve unrelated content and functionality, keep accessibility and responsive behavior intact, avoid introducing anti-AI patterns, and verify proportionally.
+
+Explicit user direction wins over the plugin's aesthetic defaults: follow a requested visual treatment while keeping accessibility, functionality, and data safety. When the user changes an earlier decision, adopt it and keep the result coherent around it. Do not redesign unrelated areas or expand a small request into a redesign; suggest broader improvements separately.
 
 ## Binding principles
 
