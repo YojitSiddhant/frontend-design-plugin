@@ -10,6 +10,15 @@
 - Use semantic type roles such as expressive/communication, productive/operational, heading, body, label, metadata, and supporting text rather than arbitrary font sizes.
 - Design for text expansion: longer labels, multiline content, localization, and accessibility text scaling should reflow without clipping or destroying hierarchy.
 
+## Reading and semantics
+
+- Keep heading semantics independent of visual size: use real heading levels in order (one page-level heading, no skipped levels) and style them to fit the surface; do not create headings with bold paragraph text, and do not reorder levels to balance visuals.
+- Base body text on a comfortable reading size for the context; use smaller body text sparingly for genuinely secondary content. Use at most one lead/intro paragraph per page.
+- Long-form reading needs a constrained line length (roughly 45–80 characters) and looser line height; tight leading is only for short, constrained labels, never multi-line prose.
+- Align line heights to a consistent vertical rhythm, and size type in relative units so zoom and user text preferences work.
+- Links: distinguish links by more than color (underline by default in running text; context-only styling such as navigation may drop it); write link text that names the destination; keep visited styling where revisiting matters; announce links that open new tabs. Keep punctuation outside link text.
+- Write headings, labels, and buttons in a consistent case (sentence case is the safe default) and avoid all caps for running text.
+
 ## Context
 
 Operational interfaces may use compact type and several gray steps (Twenty documents a 13px-root, dense workspace system). Marketing and commerce can use larger type and more whitespace when it supports communication or product discovery. Neither scale is universal.

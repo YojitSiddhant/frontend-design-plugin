@@ -75,6 +75,18 @@ Classify the current surface before choosing patterns. Useful contexts include m
 
 Emphasis is a budget. Usually one element or group per decision context earns high attention (the primary action or the key fact); supporting elements get medium attention; utilities and metadata should recede. Accent color on many elements at once—active navigation, badges, links, and the primary button all competing—destroys the signal. Put the most important content where reading begins (top-leading edge, adjusted for RTL), and use alignment and indentation to express relationships.
 
+## Composition — building good hierarchy
+
+Avoiding bad patterns is not enough; compose deliberately:
+
+- **Focal point:** decide the one thing each view or section must communicate first, then create it through placement (where reading begins), scale contrast, and surrounding space together—not through color or effects alone.
+- **Proportion:** use a small ladder of distinct type and spacing steps so differences read as intentional; adjacent steps that are too close look like mistakes. Weight and size interact—a large light heading and a small bold label can carry different kinds of emphasis.
+- **Rhythm:** keep spacing consistent within repeated structures (lists, rows, sections of one kind) and vary it deliberately at real boundaries or for emphasis. Consistency lets users predict; variation must mean something.
+- **Alignment and grouping:** share edges across regions, use indentation for subordination, and group by proximity and similarity before adding containers.
+- **Color with purpose:** keep running text neutral; reserve accent for primary actions, selection, links, and status. Pair each surface role with its matching foreground role so contrast holds across themes.
+- **Motion with purpose:** productive (brief, unobtrusive) motion for frequent task interactions—confirming a change, showing where something went, maintaining continuity; expressive motion only for occasional, meaningful moments. Never put motion on high-frequency actions where it delays work, and provide reduced-motion alternatives.
+- **Brand expression** lives in the composition choices above, copy, imagery, and type—applied consistently—rather than in added decoration.
+
 ## Existing-system extraction
 
 For an existing product, infer the system from evidence before designing: CSS variables, Tailwind/theme config, token files, component libraries, type/spacing/radius scales, borders, shadows, semantic colors, breakpoints, layout primitives, and shared components. Classify each apparent inconsistency as **intentional** (serves a context, e.g. denser admin type than marketing type), **legacy** (older convention still in use), **local exception** (deliberate one-off), or **accidental** (drift with no reason). Normalize only the accidental; preserve the intentional and local; treat legacy migration as out of scope unless requested.

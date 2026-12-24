@@ -20,7 +20,9 @@ Discovery products may need result grids or listing cards instead when users bro
 - **Sorting:** indicate the current sort column and direction; keep one sensible default.
 - **Row actions:** keep the most frequent action visible, group the rest in a row menu, place destructive actions last, and avoid primary-emphasis buttons inside rows.
 - **Status:** at most one severity signal per row; use color for status, not category (categories use neutral text or tags), and always pair color with text.
-- **Bulk actions:** appear only when items are selected, state the selection count, and allow clearing; consider whether selection persists across pages and filters, and say so.
+- **Bulk actions:** appear only when items are selected, state the selection count, and allow clearing; consider whether selection persists across pages and filters, and say so. "Select all" must state its scope—visible page or every matching record, including unloaded ones—and bulk actions must act on exactly that scope.
+- **Selection model:** decide between checkbox-style toggle selection (clicking adds/removes; suits touch and bulk work) and replace selection (click selects one, modifiers extend; suits desktop file-like lists). On touch, selection behaves as toggle. When rows both open a record and are selectable, keep those two gestures distinct (e.g. checkbox vs row link).
+- **Hover-revealed actions** need an equivalent path for touch and keyboard (visible on focus, a row menu, or always-visible on touch).
 - **Filters and search:** keep active filters visible and individually removable, show result counts, and differentiate no-results from no-data (see `components.md`).
 - **Density:** offer or choose row density by task; operational tables may stay compact. Keep a list-detail split or side panel when users inspect records without losing their place.
 - **Semantics:** static data uses a native table; adopt grid behavior only for cell-level interaction (see `accessibility.md`).

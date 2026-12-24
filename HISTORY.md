@@ -260,3 +260,7 @@ Researched official guidance from the WAI-ARIA Authoring Practices Guide, GOV.UK
 - `websites.md`, `dashboards.md`: public-surface and application-class reasoning.
 - `anti-ai-patterns.md`: accent-everywhere, behaviorally hollow components, tooltip crutch, borrowed-system homogenization, ideal-data design.
 - Workflows: one-line lifecycle hooks referencing the new canonical rules. V1.2 preservation and background rules unchanged. Provenance and access status in `references/reference-sources.md`.
+
+### V1.3 Phase B (2026-12-24, uncommitted)
+
+Completed research Phase A could not reach: Material Design 3 via official Android adaptive-layout guidance, current Shopify App Home/Polaris patterns, React Aria (Spectrum's behavioral layer), Fluent 2 component usage pages, and GOV.UK typography; plus positive composition guidance from Apple, Atlassian, and Carbon. Integrated into existing references only: positive composition (`design-principles.md`), reading/link semantics (`typography.md`), list-detail continuity (`responsive-design.md`), toolbar overflow and detail-page structure (`dashboards.md`), menu ordering, recoverable messages, and persistent unsaved state (`components.md`), selection models and select-all scope (`tables.md`), live-region urgency and hover-as-enhancement (`accessibility.md`). No new files, no architecture or workflow change. Provenance and access gaps in `references/reference-sources.md`.

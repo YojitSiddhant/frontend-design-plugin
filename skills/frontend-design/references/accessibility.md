@@ -39,7 +39,7 @@ A role is a promise: assigning it creates keyboard and focus obligations; it doe
 
 ## Measurable baselines
 
-Text contrast 4.5:1 (3:1 for large text); non-text UI and meaningful graphic marks 3:1; content reflows at 320 CSS px without two-dimensional scrolling (except intentional data/code regions); text resizes to 200% without clipping; touch targets at least 24×24 CSS px, with roughly 44px preferred for primary touch controls. Announce dynamic results (loading completion, filter counts, errors) through live regions or focus moves, without announcing every skeleton.
+Text contrast 4.5:1 (3:1 for large text); non-text UI and meaningful graphic marks 3:1; content reflows at 320 CSS px without two-dimensional scrolling (except intentional data/code regions); text resizes to 200% without clipping; touch targets at least 24×24 CSS px, with roughly 44px preferred for primary touch controls. Announce dynamic results (loading completion, filter counts, errors) through live regions or focus moves, without announcing every skeleton; urgent errors and warnings may interrupt, while info and success should be announced politely. Hover styles are pointer-only enhancements—no essential information or action may depend on hover.
 
 **RTL:** mirror layout, directional icons, and back/next navigation; do not mirror logos, media, clocks, checkmarks, or digit order within numbers.
 
