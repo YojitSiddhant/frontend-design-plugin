@@ -36,8 +36,10 @@ The skill router selects the necessary workflow stages and specialized reference
 - Four workflows complete.
 - Final whole-plugin audit completed.
 - V1.1 quality hardening and implementation-intelligence refinement completed.
-- Official plugin version: `1.1.0`.
+- V1.2 preservation and background safety upgrade completed.
+- V1.3 design-intelligence research (Phase A and B) and continuous design governance completed.
+- Official plugin version: `1.3.0`.
 
 ## Future development
 
-Future enhancements are optional and should follow the completed architecture. No additional research phase is required for the current v1.1.0 state.
+Future enhancements are optional and should follow the completed architecture. No additional research phase is required for the current v1.3.0 state.

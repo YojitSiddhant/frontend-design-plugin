@@ -13,7 +13,7 @@
 ## Reading and semantics
 
 - Keep heading semantics independent of visual size: use real heading levels in order (one page-level heading, no skipped levels) and style them to fit the surface; do not create headings with bold paragraph text, and do not reorder levels to balance visuals.
-- Base body text on a comfortable reading size for the context; use smaller body text sparingly for genuinely secondary content. Use at most one lead/intro paragraph per page.
+- Base body text on a comfortable reading size for the context; use smaller body text sparingly for genuinely secondary content. A lead/intro paragraph is usually used once per page or long-form section; repeated lead styling dilutes emphasis.
 - Long-form reading needs a constrained line length (roughly 45–80 characters) and looser line height; tight leading is only for short, constrained labels, never multi-line prose.
 - Align line heights to a consistent vertical rhythm, and size type in relative units so zoom and user text preferences work.
 - Links: distinguish links by more than color (underline by default in running text; context-only styling such as navigation may drop it); write link text that names the destination; keep visited styling where revisiting matters; announce links that open new tabs. Keep punctuation outside link text.

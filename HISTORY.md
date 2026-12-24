@@ -249,7 +249,7 @@ History is curated and should evolve with meaningful architectural, research, or
 
 Strengthened the existing Audit → Design → Implementation → Verification architecture with a proportional content & feature preservation contract, an explicit visual-redesign versus product-scope boundary, responsive reachability requirements, and before/after verification that treats unauthorized meaningful deletion as a regression. Added a white light-mode canvas default for new work, restrictions on invented decorative page/large-section backgrounds, and exceptions for explicit user direction, existing brand language, dark mode, semantic component surfaces, and accessibility.
 
-## V1.3 — Design-intelligence upgrade (2026-12-24, unreleased)
+## V1.3 — Design-intelligence upgrade (2026-12-24)
 
 Researched official guidance from the WAI-ARIA Authoring Practices Guide, GOV.UK Design System, GitHub Primer, IBM Carbon, Atlassian, Shopify app design/Polaris (partial), Apple HIG (structured data), Fluent 2 (partial), and Spectrum (partial); Material Design 3 was not readable. Compared findings against V1.2 and integrated only genuine gaps into existing canonical references—no new files and no architecture change:
 
@@ -261,10 +261,14 @@ Researched official guidance from the WAI-ARIA Authoring Practices Guide, GOV.UK
 - `anti-ai-patterns.md`: accent-everywhere, behaviorally hollow components, tooltip crutch, borrowed-system homogenization, ideal-data design.
 - Workflows: one-line lifecycle hooks referencing the new canonical rules. V1.2 preservation and background rules unchanged. Provenance and access status in `references/reference-sources.md`.
 
-### V1.3 Phase B (2026-12-24, uncommitted)
+### V1.3 Phase B (2026-12-24)
 
 Completed research Phase A could not reach: Material Design 3 via official Android adaptive-layout guidance, current Shopify App Home/Polaris patterns, React Aria (Spectrum's behavioral layer), Fluent 2 component usage pages, and GOV.UK typography; plus positive composition guidance from Apple, Atlassian, and Carbon. Integrated into existing references only: positive composition (`design-principles.md`), reading/link semantics (`typography.md`), list-detail continuity (`responsive-design.md`), toolbar overflow and detail-page structure (`dashboards.md`), menu ordering, recoverable messages, and persistent unsaved state (`components.md`), selection models and select-all scope (`tables.md`), live-region urgency and hover-as-enhancement (`accessibility.md`). No new files, no architecture or workflow change. Provenance and access gaps in `references/reference-sources.md`.
 
-## V1.3 — Activation and continuity refinement (2026-12-24, uncommitted)
+## V1.3 — Activation and continuity refinement (2026-12-24)
 
 Broadened the `SKILL.md` description so automatic discovery covers everyday UI work (component edits, CSS/Tailwind, spacing, color, UI bugs, responsive fixes, features with UI, follow-up tweaks) with explicit exclusions for backend-only, database, API, infrastructure, deployment, Git, and docs-only tasks. Added two short router sections: proportional execution (small change / section or feature / full lifecycle) and continuity with user-direction precedence. No references, workflows, or architecture changed; no hooks, agents, or scripts added. Activation remains model-driven by the skill description and cannot be guaranteed.
+
+## V1.3.0 — Official version alignment (2026-12-24)
+
+The validated V1.3 state—Phase A and Phase B design intelligence plus continuous design governance—is officially plugin version `1.3.0`. Finalization made small contextual clarifications (toolbar wrapping, destructive menu ordering, lead paragraphs, touch selection), added a marketplace description, and refreshed README and development-plan status. Validation was static rule inspection and scenario reasoning; no formal live frontend or visual benchmark was performed.

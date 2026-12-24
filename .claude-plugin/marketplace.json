@@ -3,6 +3,9 @@
   "owner": {
     "name": "Siddhant Yojit"
   },
+  "metadata": {
+    "description": "Local marketplace for the Frontend Design plugin: context-sensitive design intelligence for auditing, designing, implementing, and verifying frontend UI."
+  },
   "plugins": [
     {
       "name": "frontend-design",
