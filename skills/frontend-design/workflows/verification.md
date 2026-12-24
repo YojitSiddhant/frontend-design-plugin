@@ -83,11 +83,11 @@ At each relevant width verify that the primary task remains accessible, content 
 
 Treat hiding as high scrutiny: narrow width alone is not sufficient justification. Confirm important content and actions remain reachable through reflow, disclosure, scrolling, drawers/sheets, menus, or an equivalent path.
 
-Specifically look for half-visible cards, horizontal overflow, clipped text, fixed-height failures, crowded controls, broken swipe areas, inaccessible navigation, modal/drawer overflow, and keyboard/input overlap. Test long labels, multiline content, localization-like expansion, larger text, missing optional metadata, and reflow where practical.
+Specifically look for half-visible cards, horizontal overflow, clipped text, fixed-height failures, crowded controls, broken swipe areas, inaccessible navigation, modal/drawer overflow, and keyboard/input overlap. Test long labels, multiline content, localization-like expansion, larger text, missing optional metadata, missing images, zero/one/many results, extreme numbers, and reflow where practical.
 
 ## 8. Verify accessibility and motion
 
-Accessibility is P0. Verify relevant semantics, headings, landmarks, labels, accessible names, button/link semantics, keyboard navigation, visible focus, logical order, dialog focus behavior, contrast, non-color cues, status/error communication, text scaling, reflow, reduced motion, and touch targets.
+Accessibility is P0. Verify relevant semantics, headings, landmarks, labels, accessible names, button/link semantics, role behavioral contracts (composite-widget arrow keys, menu vs navigation, grid vs table, dialog focus), keyboard navigation, visible focus, logical order, dialog focus behavior, contrast, non-color cues, status/error communication, text scaling, reflow, reduced motion, and touch targets.
 
 Use `Verified` only for directly tested or inspectable behavior. Mark specialist/manual checks as `Needs manual verification`; do not claim full WCAG compliance without testing to that standard.
 

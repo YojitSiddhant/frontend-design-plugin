@@ -29,6 +29,10 @@ For each major region, choose from `keep`, `resize`, `reflow`, `reorder`, `stack
 
 Record the transformation concisely as desktop → intermediate → narrow behavior. Examples: sidebar → collapsible rail → drawer; filter toolbar → condensed controls → filter trigger and sheet; comparison table → selective columns or intentional horizontal scroll → row detail/disclosure. Do not convert every table to cards or every grid to a one-column stack.
 
+Decide by available space (size classes, container width), not by device name or orientation. Keep functionality equivalent across sizes; change how much is visible at once and the interaction model, not what users can do. `transform` (re-architect, e.g. list-detail → single pane with back navigation) and `carousel` are also available, but carousel must not hide essential content or primary actions.
+
+None of these is automatic: table → cards, sidebar → drawer, toolbar → filter sheet, multi-column grid → one column, and dialog → full-screen sheet each need a reason grounded in the task. A compact table, a horizontal filter strip, a collapsible rail, or a two-column narrow grid is often the better answer.
+
 Responsive behavior also depends on available height, pointer/touch/keyboard input, text-size preferences, localization, reduced motion, contrast, resizable windows, performance, and content length. Test between nominal breakpoints and at 320px where applicable; verify long labels, larger text, multiline content, missing metadata, landscape, intentional overflow, focus order, and mobile page length.
 
 ## Responsive transformation decision matrix

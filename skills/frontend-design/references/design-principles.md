@@ -65,7 +65,23 @@ Non-white page or large-section surfaces require a real justification: explicit 
 
 ## Product and surface context
 
-Classify the current surface before choosing patterns. Useful contexts include marketing/product websites, marketplaces, ecommerce, booking, CRM, admin, analytics, productivity, document, survey/form, settings/configuration, search/discovery, and operational interfaces. These are decision contexts—not templates—and influence density, navigation, hierarchy, imagery, components, and responsive behavior.
+Classify the current surface before choosing patterns. Useful contexts include marketing/product websites, portfolios, documentation, marketplaces, ecommerce, booking, CRM, admin, analytics, developer tools, enterprise, productivity, document, survey/form, settings/configuration, search/discovery, and operational interfaces. These are decision contexts—not templates—and influence density, navigation, hierarchy, imagery, components, and responsive behavior. Public-surface classes are reasoned in `websites.md`; application classes in `dashboards.md`.
+
+**Goal before component.** Ask what the user is trying to accomplish before asking which component to use. A component is an implementation of a decision, not the decision: choose the pattern for the user goal (find, compare, act on many, complete a transaction, learn, configure), then the components that realize it. Decoration never drives architecture.
+
+**Anti-homogenization.** The same reasoning must produce different results for different products. A portfolio should read as that person's work, a developer tool may stay dense, a luxury site may stay spacious, a creative site may intentionally break conventions. Do not converge every output on one system's aesthetic, including any external design system studied as provenance.
+
+## Attention hierarchy
+
+Emphasis is a budget. Usually one element or group per decision context earns high attention (the primary action or the key fact); supporting elements get medium attention; utilities and metadata should recede. Accent color on many elements at once—active navigation, badges, links, and the primary button all competing—destroys the signal. Put the most important content where reading begins (top-leading edge, adjusted for RTL), and use alignment and indentation to express relationships.
+
+## Existing-system extraction
+
+For an existing product, infer the system from evidence before designing: CSS variables, Tailwind/theme config, token files, component libraries, type/spacing/radius scales, borders, shadows, semantic colors, breakpoints, layout primitives, and shared components. Classify each apparent inconsistency as **intentional** (serves a context, e.g. denser admin type than marketing type), **legacy** (older convention still in use), **local exception** (deliberate one-off), or **accidental** (drift with no reason). Normalize only the accidental; preserve the intentional and local; treat legacy migration as out of scope unless requested.
+
+## Content resilience
+
+Design for real content, not ideal mock data. Check very short and very long values (names, company and project titles), missing or broken images, missing optional metadata, zero/one/hundreds of results, large and negative numbers, localization expansion, RTL, text scaling, validation and network errors, loading and partial loading, permission-restricted, disabled, archived, and deleted resources, and empty dashboards. Layouts should wrap or reflow rather than clip; truncation of essential content needs an accessible way to see the full value. Distinguish "no data yet", "no results for this query", and "data unavailable"—they need different messages and recovery.
 
 ## P1 — contextual judgment
 

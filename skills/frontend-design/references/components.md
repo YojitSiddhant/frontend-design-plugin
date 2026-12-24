@@ -58,6 +58,35 @@ Component boundaries should represent reusable behavior, semantic responsibility
 
 shadcn/ui is useful evidence for composability, inspectability, ownership, semantic variables, and accessible primitives—not a universal visual target.
 
+## Component selection criteria
+
+Decide from user goal and behavior, not appearance. Each choice below carries behavioral obligations defined in `accessibility.md`.
+
+- **Button vs link vs menu button:** links navigate to a location (they can be opened, shared, and go in history); buttons change state or submit. A menu button opens a list of commands; it cannot display a current value, so do not use it as a value picker.
+- **Choosing a value:** 2–4 short mutually exclusive options that apply immediately → segmented control or radio group; a bounded list where options need not be visible → native select; a large or searchable set where typing narrows choices → combobox/autocomplete; multiple selection from a visible list → checkbox group or listbox; selection with search, many items, and commit/cancel → a selection panel. Options containing their own controls need a grid, not a listbox.
+- **Switching content:** tabs for parallel, separate sections viewed one at a time, where the first is the most relevant—not for sequential steps or content users must compare. Tabs that change the URL are navigation; tabs that only switch panels are panels; do not mix them. Segmented control for switching a view, sort, or filter of the same content. Disclosure for one optional region; accordion for several related sections when there is evidence users need only some. Before hiding content in tabs, accordions, or details, test simpler options: better headings, splitting pages, anchors, or a table of contents. Never hide content most users need.
+- **Overlays:** dialog for a short, user-initiated, focused task or required decision; alert dialog only for critical, ideally irreversible consequences (not for undoable actions or pure information); drawer/side panel when parent context must stay visible; sheet for a scoped task on compact screens; popover for small temporary content on wide layouts (use a sheet in compact space); tooltip only as supplementary text on focusable elements—never essential information, never the only explanation of a disabled control (touch has no hover). Do not nest modals, put full pages or bulk-action tables inside dialogs, or show more than one popover at a time.
+- **Collections:** table for comparing attributes across records; grid (interactive) when cells are editable or many controls would create excessive tab stops; list for scanning one item at a time; cards for independent, visually browsed objects; timeline for chronological events. Pagination when users need mostly the first pages, location, or shareable position; "load more" for exploratory browsing that should keep position; infinite scroll only for feed-like consumption with no footer dependency. Carousel only for browsing peers of equal priority with visible controls—never to hide essential content or primary actions.
+- **Navigation structure:** see `navigation.md`.
+
+## Feedback and message selection
+
+Separate message **status** (info, success, warning, critical, unavailable) from **type**, then choose the least disruptive type that still reaches the user:
+
+- Inline message: field- or control-level feedback, adjacent to its subject.
+- Section message: condition affecting one region; messages about dialog content go inside the dialog.
+- Banner: product- or page-wide condition not caused by the current input; usually one at a time, never for validation errors.
+- Toast: brief, non-critical confirmation of something the user just did; critical or actionable information must not depend on a timed toast.
+- Dialog: only when the user must decide before continuing.
+
+Show success feedback when the result is not otherwise visible; skip it when the outcome is self-evident. Warn only about unexpected, irreversible loss—not consequences the user deliberately chose; prefer undo over confirmation for recoverable actions.
+
+**Loading:** show content or placeholders as early as possible and let users keep working. As a heuristic, avoid indicators for near-instant work, use indeterminate indicators for short waits, determinate progress when duration is known or long, and background processing for very long tasks. Skeletons suit large content regions; spinners suit small, local work.
+
+**Empty states** come in kinds: no data yet (explain what appears here and the first action), no results (show the query/filters and how to broaden or clear them), and unavailable/error/permission (say why and what to do; never disguise lost or failed data as "empty"). Replace the region that would hold the data, give one primary next action, and avoid dead ends. **Degraded states:** keep the page usable, show failure where the content would be, keep core controls, and explain unavailable critical actions.
+
+**Saving model:** prefer explicit save for text and multi-field forms; immediate apply is appropriate for single toggles, segmented controls, and single selects. Do not mix both in one form without clear signaling. Preserve input after failure and warn before discarding unsaved changes.
+
 ## Interaction and state decision matrix
 
 Choose an interaction pattern from interruption, context, content amount, persistence, and task continuity. Use inline disclosure when the related content belongs in the current flow; a popover or menu for brief local choice/action; a dialog for a focused consequential interruption; a drawer or side panel when background context should remain available during substantial secondary work; and navigation or a separate view when the state needs durable location or deep-linking. On narrow screens, reassess available space and comparison needs rather than converting every dialog to a sheet or every panel to a drawer.

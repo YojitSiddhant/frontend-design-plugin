@@ -22,6 +22,12 @@ For each smell, first check product context and content purpose. The correct rul
 - **Decorative background invention / premium beige syndrome:** adds cream, beige, warm-white, pastel, tinted, or gradient page/section surfaces without user, brand, semantic, functional, or accessibility justification. In new light-mode work, use a white canvas by default.
 - **Alternating section-color template:** cycles white and tinted bands to manufacture hierarchy. Prefer structural hierarchy; preserve an intentional existing system.
 
+- **Accent everywhere:** active navigation, badges, links, and the primary action all compete in the brand color. Spend high attention on one element per decision context.
+- **Behaviorally hollow components:** something that looks like tabs, a menu, a combobox, or a dialog without the keyboard/focus contract (see `accessibility.md`).
+- **Tooltip as crutch:** essential explanation hidden in hover-only tooltips.
+- **Borrowed-system homogenization:** importing one design system's look (or any famous product's) into an unrelated product, or making every output converge on the same composition.
+- **Ideal-data design:** layouts that only work with perfect short content and fully populated data.
+
 These are review prompts, not rigid prohibitions. See `design-principles.md`, `dashboards.md`, and `websites.md` for context-specific exceptions.
 
 ## Design-system discipline

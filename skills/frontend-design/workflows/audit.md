@@ -48,7 +48,7 @@ Briefly document the current conventions for:
 - elevation, overlays, and floating layers
 - buttons, inputs, cards, tables, tabs, navigation, dialogs, drawers, menus, popovers, badges, and tooltips
 
-Reason through `raw values → primitives → semantic roles → components → product composition`. Flag inconsistent or local values only when the existing system already provides an appropriate role; do not replace a working architecture because another system is preferred.
+Reason through `raw values → primitives → semantic roles → components → product composition`. Classify apparent inconsistencies as intentional, legacy, local exception, or accidental (see `design-principles.md`); flag only accidental drift where the existing system already provides an appropriate role; do not replace a working architecture because another system is preferred.
 
 ## 5. Audit hierarchy and density
 
@@ -89,7 +89,7 @@ Inspect relevant states: default, hover, focus, active, pressed, selected, check
 
 Audit structural transformation, not just whether the layout fits. At relevant viewports and content conditions, record what remains, moves, stacks, scrolls, hides, becomes progressive disclosure, or becomes a drawer/menu. Consider mobile, tablet, desktop, orientation, text scaling, localization, long labels, touch, pointer, keyboard, and desktop parallel work where relevant.
 
-Accessibility is P0. Inspect semantics, landmarks, labels, accessible names, keyboard access, focus visibility/order/management, contrast, non-color cues, text alternatives, text scaling, reflow, reduced motion, touch targets, errors, status, and disabled states. Separate source-confirmed findings from issues requiring runtime or manual verification; never claim compliance from source inspection alone.
+Accessibility is P0. Inspect semantics, landmarks, behavioral contracts of custom widgets (see `accessibility.md`), labels, accessible names, keyboard access, focus visibility/order/management, contrast, non-color cues, text alternatives, text scaling, reflow, reduced motion, touch targets, errors, status, and disabled states. Separate source-confirmed findings from issues requiring runtime or manual verification; never claim compliance from source inspection alone.
 
 ## 9. Run the anti-AI review
 

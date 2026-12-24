@@ -81,7 +81,7 @@ First identify applicable tokens, colors, typography, spacing, radius, primitive
 4. New domain-specific component or pattern
 5. New primitive only when genuinely necessary
 
-For every major choice, state its semantic role, interaction purpose, required states, responsive behavior, and accessibility implications. Preserve existing project language unless the audit provides a justified reason to change it.
+Decide the user goal and pattern before the component (see `components.md` selection criteria). For every major choice, state its semantic role, behavioral contract, interaction purpose, required states, responsive behavior, and accessibility implications. Preserve existing project language unless the audit provides a justified reason to change it.
 
 ## 8. Justify boundaries and actions
 
@@ -99,7 +99,7 @@ For data, choose table, data grid, list, grouped rows, cards, or another structu
 
 Design relevant component states: default, hover, focus, active, pressed, selected, checked, disabled, loading, read-only, invalid, success, expanded, and collapsed.
 
-Design page/content states: loading, first use, empty, no results, no permission, partial failure, full failure, retry, success, long content, and text expansion.
+Design page/content states: loading, first use, empty, no results, no permission, unavailable, partial failure, full failure, retry, success, long content, and text expansion. Check content resilience against real, not ideal, data (see `design-principles.md`).
 
 Choose feedback by severity and persistence: inline validation, inline/section message, banner, toast, dialog, or progress. Preserve user input after failure and provide recovery where possible.
 

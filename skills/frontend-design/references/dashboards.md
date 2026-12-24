@@ -20,6 +20,14 @@
 
 Do not force these patterns onto a simple marketing or commerce page.
 
+## Application classes
+
+- **SaaS application:** repeated use favors stable landmarks, predictable action placement, saved views, and settings structured as label + control groups; permissions must show what is unavailable and why.
+- **CRM / admin / commerce admin:** resource management—index (search, filters, sort, bulk actions, status) → record detail (identity, status, primary action, activity/audit history) → edit. Keep density operational; do not recreate a host platform's chrome inside an embedded app.
+- **Analytics:** the question being answered sets hierarchy—headline KPIs with comparison period and units, then trends, then breakdowns and drill-down. Time range and filters are global context and must stay visible; never present invented numbers. Label axes, limit series, and do not encode meaning only by color.
+- **Developer tools:** dense, monospace-friendly, copyable values, logs and status streams, keyboard and command access, and precise technical vocabulary. Whitespace should not reduce visible information.
+- **Enterprise:** multi-step and multi-role workflows, auditability, reliability states, and long sessions; prefer explicit save, clear status, and recovery over novelty.
+
 Operational surfaces should be checked for dashboard dilution: excessive card padding, repeated large gaps, unnecessary full-viewport sections, and mobile layouts that stack every control and metric into a long page. Preserve comparison and critical actions through selective disclosure, condensed toolbars, intentional scrolling, reordered KPIs, or drawers where the task supports it. Density should serve scanning and operation, not become a universal compactness rule.
 
 ## Dashboard and toolbar adaptation

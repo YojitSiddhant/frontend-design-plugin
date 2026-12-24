@@ -52,6 +52,21 @@ The generalizable contribution is the reasoning behind semantic roles, predictab
 - [IBM Carbon spacing](https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview) — component versus layout spacing, stack primitives, density, and breakpoint adjustments.
 - [Apple HIG layout](https://developer.apple.com/design/human-interface-guidelines/layout) — grouping, alignment, progressive disclosure, available-space adaptation, text-size changes, localization, and preserving functionality across size classes.
 
-### Secondary agent-oriented reference
+## V1.3 — Design-intelligence research (2026-12-24)
+
+Official sources were read for transferable reasoning only; no text, assets, token values, or layouts were copied. Access status is recorded honestly.
+
+- [W3C WAI-ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) — **read** (read-me-first, keyboard interface, landmarks, menu/menu button, tabs, disclosure, accordion, combobox, listbox, grid, table, dialog, carousel, breadcrumb): role-created behavioral obligations.
+- [GOV.UK Design System](https://design-system.service.gov.uk/) — **read** (validation, error summary/message, question pages, check answers, tabs, accordion, details, task list, pagination, table, warning text, notification banner, layout, spacing; typography page unavailable): when-not-to-use discipline, error recovery, task completion.
+- [GitHub Primer](https://primer.style/product/ui-patterns/) — **read** (UI patterns: saving, empty states, notification messaging, loading, forms, degraded experiences, progressive disclosure, navigation, data visualization; responsive, layout; DataTable, ActionMenu, SelectPanel, Tooltip, SegmentedControl).
+- [IBM Carbon](https://carbondesignsystem.com/patterns/overview/) — **read** (patterns overview, notifications, empty states, dialogs, Carbon for AI): foundations vs components vs patterns; least-disruptive notification; empty-state kinds.
+- [Atlassian Design System](https://atlassian.design/foundations/tokens) — **read** (tokens, elevation, radius, content, component index): tokens as named decisions; role-based elevation and radius.
+- [Shopify Polaris / app design](https://shopify.dev/docs/apps/design/layout) — **partially read** (Polaris API overview, app layout, app structure, visual design): admin layout by page type, row actions, status-not-category color. Resource-index and bulk-action pattern pages were not reached.
+- [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) — **read via structured data** (layout, alerts, sheets, popovers, feedback, loading, right-to-left, searching); the rendered site was not readable.
+- [Microsoft Fluent 2](https://fluent2.microsoft.design/) — **partially read** (design principles, layout, accessibility): platform adaptation, responsive techniques including re-architecture, focus continuity.
+- [Adobe Spectrum](https://spectrum.adobe.com/) — **partially read** (attention hierarchy only); other pages were not retrievable.
+- [Material Design 3](https://m3.material.io/) — **not readable** in this research (JavaScript-rendered pages returned no content; layout subpaths returned 404). No new Material-derived guidance was added in V1.3; earlier Phase 1C provenance stands.
+
+## Phase 2 — Secondary agent-oriented reference
 
 - [Design System Skills](https://github.com/dylantarre/design-system-skills) — implementation reference for spacing, radius, breakpoints, responsive typography, layout primitives, and accessibility. It is not treated as equivalent authority to the first-party sources, and its architecture is not copied.

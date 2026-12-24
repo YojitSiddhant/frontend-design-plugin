@@ -107,7 +107,7 @@ Test long names, long labels, localization expansion, multiline content, larger 
 
 ## 9. Implement accessibility and motion
 
-Accessibility is P0. Use semantic elements, correct button/link semantics, labels, accessible names, heading structure, landmarks, keyboard interaction, visible focus, logical order, dialog focus management, non-color cues, existing contrast-compatible tokens, status/error communication, reduced-motion support, touch targets, reflow, and text scaling. Prefer existing accessible primitives.
+Accessibility is P0. Use semantic elements, correct button/link semantics, labels, accessible names, heading structure, landmarks, keyboard interaction, visible focus, logical order, dialog focus management, non-color cues, existing contrast-compatible tokens, status/error communication, reduced-motion support, touch targets, reflow, and text scaling. Prefer native elements and existing accessible primitives; any custom role must implement its full keyboard/focus contract (see `accessibility.md`).
 
 Implement motion only when approved or clearly needed to explain state or spatial change. Do not add animation as polish by default; respect reduced motion and avoid delaying or obscuring work.
 

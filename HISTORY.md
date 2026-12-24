@@ -248,3 +248,15 @@ History is curated and should evolve with meaningful architectural, research, or
 ## V1.2.0 — Preservation and background safety upgrade (2026-12-21)
 
 Strengthened the existing Audit → Design → Implementation → Verification architecture with a proportional content & feature preservation contract, an explicit visual-redesign versus product-scope boundary, responsive reachability requirements, and before/after verification that treats unauthorized meaningful deletion as a regression. Added a white light-mode canvas default for new work, restrictions on invented decorative page/large-section backgrounds, and exceptions for explicit user direction, existing brand language, dark mode, semantic component surfaces, and accessibility.
+
+## V1.3 — Design-intelligence upgrade (2026-12-24, unreleased)
+
+Researched official guidance from the WAI-ARIA Authoring Practices Guide, GOV.UK Design System, GitHub Primer, IBM Carbon, Atlassian, Shopify app design/Polaris (partial), Apple HIG (structured data), Fluent 2 (partial), and Spectrum (partial); Material Design 3 was not readable. Compared findings against V1.2 and integrated only genuine gaps into existing canonical references—no new files and no architecture change:
+
+- `design-principles.md`: goal-before-component, anti-homogenization, attention hierarchy, existing-system classification (intentional/legacy/local exception/accidental), content resilience.
+- `components.md`: component-selection criteria, feedback/message selection, loading, empty/degraded-state kinds, saving model.
+- `accessibility.md`: role behavioral contracts, measurable baselines, RTL mirroring.
+- `forms.md`, `tables.md`, `navigation.md`, `responsive-design.md`: validation/error recovery, data-interface decisions, navigation semantics, size-class reasoning and non-automatic transformations.
+- `websites.md`, `dashboards.md`: public-surface and application-class reasoning.
+- `anti-ai-patterns.md`: accent-everywhere, behaviorally hollow components, tooltip crutch, borrowed-system homogenization, ideal-data design.
+- Workflows: one-line lifecycle hooks referencing the new canonical rules. V1.2 preservation and background rules unchanged. Provenance and access status in `references/reference-sources.md`.

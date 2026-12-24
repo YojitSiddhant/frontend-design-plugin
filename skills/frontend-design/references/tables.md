@@ -14,6 +14,17 @@ Dense tables are appropriate in CRM, analytics, and operational products, not au
 
 Discovery products may need result grids or listing cards instead when users browse independent visual objects; choose the structure from the decision users must make.
 
+## Data-interface decisions
+
+- **Identity and alignment:** make the primary identifier the row header; right-align numeric values; use a caption or visible title and header scope. Never use a table for layout.
+- **Sorting:** indicate the current sort column and direction; keep one sensible default.
+- **Row actions:** keep the most frequent action visible, group the rest in a row menu, place destructive actions last, and avoid primary-emphasis buttons inside rows.
+- **Status:** at most one severity signal per row; use color for status, not category (categories use neutral text or tags), and always pair color with text.
+- **Bulk actions:** appear only when items are selected, state the selection count, and allow clearing; consider whether selection persists across pages and filters, and say so.
+- **Filters and search:** keep active filters visible and individually removable, show result counts, and differentiate no-results from no-data (see `components.md`).
+- **Density:** offer or choose row density by task; operational tables may stay compact. Keep a list-detail split or side panel when users inspect records without losing their place.
+- **Semantics:** static data uses a native table; adopt grid behavior only for cell-level interaction (see `accessibility.md`).
+
 ## Data-interface adaptation matrix
 
 ### Problem
